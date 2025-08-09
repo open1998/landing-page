@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>UI-landing-page</title>
+        <style type="text/css">
+
+            *{
+                padding: 0;
+                margin: 0;
+                   
+            }
+            body{
+                margin: 25px;
+                font-family: Arial, Helvetica, sans-serif;
+            }
+
+            html{
+                 background-color:rgb(255 0 0); /*root's background color */
+            }
+
+            .logo{
+                width: 120px;
+            }
+
+            .white{
+                background-color: rgb(253 253 253);
+                display: flex;
+                flex-direction: column;
+                gap: 25px;
+            }
+
+            .link{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+            nav a {
+                color: black;
+                text-decoration: none;
+                margin-right: 20px;
+                text-transform: capitalize;
+            }
+            .main{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;    
+            }
+            .main img {
+                width: 100%;
+                height: auto;
+                border-radius: 3px;
+            }
+            .main div {
+                flex: 1;
+            }
+
+            .head{
+                text-decoration: none;
+             }
+
+        </style>
+        
+
+    </head>
+    <body>
+        <div class="white">
+            <div class="link">
+            <img class="logo" src="UI images/rendered_page.png" alt="NSK-logo">
+             <nav>
+                <a href="index.html">home</a>
+                <a href="#">about</a>
+                <a href="#">services</a>
+                <a href="#">contact</a>
+                <a href=#>manu</a>
+            </nav>
+            </div>
+
+            <div class="main">
+
+            <div class="head">
+            <h1>Headline</h1>
+            <h2>Subheadline</h2>
+            <a href="#">Button</a>
+            </div>
+
+            <div>  
+            <img src="UI images/bag.jpg" alt="school-bags-and-shoes-wholsale-supplier">
+            </div>
+        </div>
+    </body>
+</html>
